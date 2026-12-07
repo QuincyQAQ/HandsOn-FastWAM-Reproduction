@@ -1,0 +1,7 @@
+{
+  "model": "replay_of_fastwam",
+  "live_inference": false,
+  "seed": 0,
+  "reference_sha256": "b14db79bf2792f65045231c65e102f137a4973cce685ef64d05589e74e2e370b",
+  "checkpoint_sha256": "9d8532d0ad8b62596ba070f7f663c9e58d67a059523b7fe4c21ea7028bedf46f"
+}

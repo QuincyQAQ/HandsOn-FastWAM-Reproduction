@@ -1,0 +1,1270 @@
+{
+  "profile": "handson",
+  "robot": {
+    "profile": "handson",
+    "hardware": "rokae_ar5_5_08_wuji1",
+    "links": 60,
+    "link_names": [
+      "link0_left",
+      "link1_left",
+      "link2_left",
+      "link3_left",
+      "link4_left",
+      "link5_left",
+      "link6_left",
+      "link7_left",
+      "attachment_left",
+      "left_palm_link",
+      "left_finger1_link1",
+      "left_finger1_link2",
+      "left_finger1_link3",
+      "left_finger1_link4",
+      "left_finger2_link1",
+      "left_finger2_link2",
+      "left_finger2_link3",
+      "left_finger2_link4",
+      "left_finger3_link1",
+      "left_finger3_link2",
+      "left_finger3_link3",
+      "left_finger3_link4",
+      "left_finger4_link1",
+      "left_finger4_link2",
+      "left_finger4_link3",
+      "left_finger4_link4",
+      "left_finger5_link1",
+      "left_finger5_link2",
+      "left_finger5_link3",
+      "left_finger5_link4",
+      "link0_right",
+      "link1_right",
+      "link2_right",
+      "link3_right",
+      "link4_right",
+      "link5_right",
+      "link6_right",
+      "link7_right",
+      "attachment_right",
+      "right_palm_link",
+      "right_finger1_link1",
+      "right_finger1_link2",
+      "right_finger1_link3",
+      "right_finger1_link4",
+      "right_finger2_link1",
+      "right_finger2_link2",
+      "right_finger2_link3",
+      "right_finger2_link4",
+      "right_finger3_link1",
+      "right_finger3_link2",
+      "right_finger3_link3",
+      "right_finger3_link4",
+      "right_finger4_link1",
+      "right_finger4_link2",
+      "right_finger4_link3",
+      "right_finger4_link4",
+      "right_finger5_link1",
+      "right_finger5_link2",
+      "right_finger5_link3",
+      "right_finger5_link4"
+    ],
+    "attached": [
+      "/World/HandsOnRobots/LeftRobot/base_left/link0_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/link1_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/link2_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/link3_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/link4_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/link5_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/link6_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/link7_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/attachment_left/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link0_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link1_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link2_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link3_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link4_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link5_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link6_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/link7_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/attachment_right/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_palm_link/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link4/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link1/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link2/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link3/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link4/visuals/BlenderVisuals"
+    ],
+    "hidden": [
+      "/World/HandsOnRobots/LeftRobot/base_left/link0_left/visuals/rokae_link0_left_AR5_5_08L_W4C6C11_base",
+      "/World/HandsOnRobots/LeftRobot/base_left/link1_left/visuals/rokae_link1_left_AR5_5_08L_W4C6C11_link1",
+      "/World/HandsOnRobots/LeftRobot/base_left/link2_left/visuals/rokae_link2_left_AR5_5_08L_W4C6C11_link2",
+      "/World/HandsOnRobots/LeftRobot/base_left/link3_left/visuals/rokae_link3_left_AR5_5_08L_W4C6C11_link3",
+      "/World/HandsOnRobots/LeftRobot/base_left/link4_left/visuals/rokae_link4_left_AR5_5_08L_W4C6C11_link4",
+      "/World/HandsOnRobots/LeftRobot/base_left/link5_left/visuals/rokae_link5_left_AR5_5_08L_W4C6C11_link5",
+      "/World/HandsOnRobots/LeftRobot/base_left/link6_left/visuals/rokae_link6_left_AR5_5_08L_W4C6C11_link6",
+      "/World/HandsOnRobots/LeftRobot/base_left/link7_left/visuals/rokae_link7_left_AR5_5_08L_W4C6C11_link7",
+      "/World/HandsOnRobots/LeftRobot/base_left/attachment_left/visuals/left_wrist_fisheye_flange_assembly",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/left_palm_link",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link1/visuals/left_finger1_link1",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link2/visuals/left_finger1_link2",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link3/visuals/left_finger1_link3",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link4/visuals/left_finger1_link4",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger1_link4/visuals/left_finger1_tip_link",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link1/visuals/left_finger2_link1",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link2/visuals/left_finger2_link2",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link3/visuals/left_finger2_link3",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link4/visuals/left_finger2_link4",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger2_link4/visuals/left_finger2_tip_link",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link1/visuals/left_finger3_link1",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link2/visuals/left_finger3_link2",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link3/visuals/left_finger3_link3",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link4/visuals/left_finger3_link4",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger3_link4/visuals/left_finger3_tip_link",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link1/visuals/left_finger4_link1",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link2/visuals/left_finger4_link2",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link3/visuals/left_finger4_link3",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link4/visuals/left_finger4_link4",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger4_link4/visuals/left_finger4_tip_link",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link1/visuals/left_finger5_link1",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link2/visuals/left_finger5_link2",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link3/visuals/left_finger5_link3",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link4/visuals/left_finger5_link4",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_finger5_link4/visuals/left_finger5_tip_link",
+      "/World/HandsOnRobots/RightRobot/base_right/link0_right/visuals/rokae_link0_right_AR5_5_08R_W4C1C9_ZY2_base",
+      "/World/HandsOnRobots/RightRobot/base_right/link1_right/visuals/rokae_link1_right_AR5_5_08R_W4C1C9_ZY2_link1",
+      "/World/HandsOnRobots/RightRobot/base_right/link2_right/visuals/rokae_link2_right_AR5_5_08R_W4C1C9_ZY2_link2",
+      "/World/HandsOnRobots/RightRobot/base_right/link3_right/visuals/rokae_link3_right_AR5_5_08R_W4C1C9_ZY2_link3",
+      "/World/HandsOnRobots/RightRobot/base_right/link4_right/visuals/rokae_link4_right_AR5_5_08R_W4C1C9_ZY2_link4",
+      "/World/HandsOnRobots/RightRobot/base_right/link5_right/visuals/rokae_link5_right_AR5_5_08R_W4C1C9_ZY2_link5",
+      "/World/HandsOnRobots/RightRobot/base_right/link6_right/visuals/rokae_link6_right_AR5_5_08R_W4C1C9_ZY2_link6",
+      "/World/HandsOnRobots/RightRobot/base_right/link7_right/visuals/rokae_link7_right_AR5_5_08R_W4C1C9_ZY2_link7",
+      "/World/HandsOnRobots/RightRobot/base_right/attachment_right/visuals/right_wrist_fisheye_flange_assembly",
+      "/World/HandsOnRobots/RightRobot/base_right/right_palm_link/visuals/right_palm_link",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link1/visuals/right_finger1_link1",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link2/visuals/right_finger1_link2",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link3/visuals/right_finger1_link3",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link4/visuals/right_finger1_link4",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger1_link4/visuals/right_finger1_tip_link",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link1/visuals/right_finger2_link1",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link2/visuals/right_finger2_link2",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link3/visuals/right_finger2_link3",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link4/visuals/right_finger2_link4",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger2_link4/visuals/right_finger2_tip_link",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link1/visuals/right_finger3_link1",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link2/visuals/right_finger3_link2",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link3/visuals/right_finger3_link3",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link4/visuals/right_finger3_link4",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger3_link4/visuals/right_finger3_tip_link",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link1/visuals/right_finger4_link1",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link2/visuals/right_finger4_link2",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link3/visuals/right_finger4_link3",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link4/visuals/right_finger4_link4",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger4_link4/visuals/right_finger4_tip_link",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link1/visuals/right_finger5_link1",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link2/visuals/right_finger5_link2",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link3/visuals/right_finger5_link3",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link4/visuals/right_finger5_link4",
+      "/World/HandsOnRobots/RightRobot/base_right/right_finger5_link4/visuals/right_finger5_tip_link"
+    ],
+    "physics_before": "6f5a7d249aa25e56993c95a0f03b00bfefb795d31178fd9faf5156a79fb29749",
+    "physics_after": "6f5a7d249aa25e56993c95a0f03b00bfefb795d31178fd9faf5156a79fb29749",
+    "bundle_manifest_sha256": "4060eafd007910b04b9a389c0e5973f7c2b299cde57ce64bf105fe1344d9bf05"
+  },
+  "room": {
+    "profile": {
+      "version": "handson_pbr_lab",
+      "mode": "randomized",
+      "seed": 0,
+      "task": "t25_place_cup_on_plate",
+      "sampling_task": "a02_object_to_tray",
+      "sampling_version": "v16_pbr_lab_v1",
+      "seed_sha256": "8df1cf6d464da67122765dea0dce6836951cb0403376531871ca25f4b6795e8d",
+      "table": "Wood051",
+      "table_tile_m": 0.8289943186855582,
+      "table_rotate_deg": 90.0,
+      "table_offset": [
+        0.7753986756264037,
+        0.3513282775636104
+      ],
+      "table_roughness": 0.4675102411380146,
+      "table_normal_strength": 0.3,
+      "palette": "blue",
+      "cabinet_color": [
+        0.15,
+        0.27,
+        0.36
+      ],
+      "wall_color": [
+        1.0,
+        0.975,
+        0.94
+      ],
+      "floor_tint": [
+        0.85,
+        0.83,
+        0.78
+      ],
+      "floor_tile_m": 2.545595410648871,
+      "floor_roughness": 0.5793470954606771,
+      "wall_tile_m": 1.7846622529360272,
+      "cabinet_x": 1.364746085061413,
+      "context_variant": 0,
+      "key_position": [
+        0.41955623470569126,
+        -1.5011766247261282,
+        2.4022916307679254
+      ],
+      "key_intensity": 1853.376590455849,
+      "key_temperature": 6139.543086071451,
+      "key_size": [
+        1.2,
+        0.85
+      ],
+      "fill_intensity": 700.0,
+      "rim_intensity": 550.0,
+      "dome_intensity": 104.21327537038859,
+      "spp": 32,
+      "exposure_multiplier": 3.0,
+      "context": false,
+      "ceiling_height": 3.0577483827737333,
+      "ceiling_variant": 1,
+      "ceiling_color": [
+        1.0,
+        1.0,
+        0.985
+      ],
+      "ceiling_light_intensity": 236.61380848014682,
+      "ceiling_light_temperature": 5328.907808385695,
+      "wall_roughness": 0.8550034442805784,
+      "wall_normal_strength": 0.07383071165674918,
+      "ceiling_roughness": 0.876658624103963,
+      "ceiling_normal_strength": 0.02199973624086677,
+      "architectural_palette": "predominantly_white"
+    },
+    "table_required": true,
+    "table_targets": [
+      "/World/Task/table/table/visuals/table_visual/table_visual"
+    ],
+    "floor_targets": [
+      "/World/Task/worldBody/floor/visuals/floor/floor"
+    ],
+    "bindings": {
+      "/World/Task/table/table/visuals/table_visual/table_visual": "/World/HandsOnAppearance/Room/Materials/Table",
+      "/World/Task/worldBody/floor/visuals/floor/floor": "/World/HandsOnAppearance/Room/Materials/Floor"
+    },
+    "textures": [
+      {
+        "material": "/World/HandsOnAppearance/Room/Materials/Table",
+        "asset": "Wood051",
+        "tile_m": [
+          0.8289943186855582,
+          0.8289943186855582
+        ],
+        "world_projection": true,
+        "normal_convention": "OpenGL",
+        "normal_strength": 0.3,
+        "rotate": 90.0,
+        "offset": [
+          0.7753986756264037,
+          0.3513282775636104
+        ],
+        "maps": {
+          "Color": {
+            "file": "Wood051/Color.jpg",
+            "sha256": "c6d61f6bfd2537f7dcb8e4c2264f77e3d8fdfbca14dcf5ff7bade7637d2125b5"
+          },
+          "NormalGL": {
+            "file": "Wood051/NormalGL.jpg",
+            "sha256": "3b175af16c417245ff8fa950de0f7dee6fc77804845825d7d5b988b30946e5e8"
+          },
+          "Roughness": {
+            "file": "Wood051/Roughness.jpg",
+            "sha256": "b4855f803bbbad6fbe8a78d514f453ba1c9989b2972775f46f835402de302b44"
+          }
+        }
+      },
+      {
+        "material": "/World/HandsOnAppearance/Room/Materials/Floor",
+        "asset": "Concrete048",
+        "tile_m": [
+          2.545595410648871,
+          2.545595410648871
+        ],
+        "world_projection": true,
+        "normal_convention": "OpenGL",
+        "normal_strength": 0.25,
+        "rotate": 0.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "maps": {
+          "Color": {
+            "file": "Concrete048/Color.jpg",
+            "sha256": "46e5f6a7670eb797ecbd6f6a45497d3cb4d9f44fac25792d9253a948bde28c9a"
+          },
+          "NormalGL": {
+            "file": "Concrete048/NormalGL.jpg",
+            "sha256": "b36f38f3ae9e706918616f777e5772cd00acf19cfb02de5e5431d8c42a7fbd3e"
+          },
+          "Roughness": {
+            "file": "Concrete048/Roughness.jpg",
+            "sha256": "875f1872565c8f80fed3a220e0183737b28cf9e2e79d18e26a37309f19689577"
+          }
+        }
+      },
+      {
+        "material": "/World/HandsOnAppearance/Room/Materials/Wall",
+        "asset": "Plaster004WhitePaint",
+        "tile_m": [
+          1.7846622529360272,
+          1.7846622529360272
+        ],
+        "world_projection": true,
+        "normal_convention": "OpenGL",
+        "normal_strength": 0.07383071165674918,
+        "rotate": 0.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "maps": {
+          "Color": {
+            "file": "Plaster004WhitePaint/Color.jpg",
+            "sha256": "51aba277a73543f6a39e9011625c0275b42cfba59c4151e579e877aba82f5d4b"
+          },
+          "NormalGL": {
+            "file": "Plaster004WhitePaint/NormalGL.jpg",
+            "sha256": "6d980fc5343ddcfce2b5c80ffe7b2b3181d05d13325ca0b33aed33575a5577be"
+          },
+          "Roughness": {
+            "file": "Plaster004WhitePaint/Roughness.jpg",
+            "sha256": "69b3a2d34b525314e4155cbbb737591f457193c64e4025f656e854912e2353aa"
+          }
+        }
+      },
+      {
+        "material": "/World/HandsOnAppearance/Room/Materials/Countertop",
+        "asset": "Concrete048",
+        "tile_m": [
+          1.1,
+          1.1
+        ],
+        "world_projection": true,
+        "normal_convention": "OpenGL",
+        "normal_strength": 0.12,
+        "rotate": 0.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "maps": {
+          "Color": {
+            "file": "Concrete048/Color.jpg",
+            "sha256": "46e5f6a7670eb797ecbd6f6a45497d3cb4d9f44fac25792d9253a948bde28c9a"
+          },
+          "NormalGL": {
+            "file": "Concrete048/NormalGL.jpg",
+            "sha256": "b36f38f3ae9e706918616f777e5772cd00acf19cfb02de5e5431d8c42a7fbd3e"
+          },
+          "Roughness": {
+            "file": "Concrete048/Roughness.jpg",
+            "sha256": "875f1872565c8f80fed3a220e0183737b28cf9e2e79d18e26a37309f19689577"
+          }
+        }
+      },
+      {
+        "material": "/World/HandsOnAppearance/Room/Materials/Ceiling",
+        "asset": "Plaster004WhitePaint",
+        "tile_m": [
+          1.6,
+          1.6
+        ],
+        "world_projection": true,
+        "normal_convention": "OpenGL",
+        "normal_strength": 0.02199973624086677,
+        "rotate": 0.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "maps": {
+          "Color": {
+            "file": "Plaster004WhitePaint/Color.jpg",
+            "sha256": "51aba277a73543f6a39e9011625c0275b42cfba59c4151e579e877aba82f5d4b"
+          },
+          "NormalGL": {
+            "file": "Plaster004WhitePaint/NormalGL.jpg",
+            "sha256": "6d980fc5343ddcfce2b5c80ffe7b2b3181d05d13325ca0b33aed33575a5577be"
+          },
+          "Roughness": {
+            "file": "Plaster004WhitePaint/Roughness.jpg",
+            "sha256": "69b3a2d34b525314e4155cbbb737591f457193c64e4025f656e854912e2353aa"
+          }
+        }
+      }
+    ],
+    "lights": [
+      {
+        "path": "/World/HandsOnAppearance/Room/Lights/WindowKey",
+        "position": [
+          0.41955623470569126,
+          -1.5011766247261282,
+          2.4022916307679254
+        ],
+        "target": [
+          -0.1,
+          0.0,
+          0.89
+        ],
+        "intensity": 1853.376590455849,
+        "size": [
+          1.2,
+          0.85
+        ],
+        "kelvin": 6139.543086071451
+      },
+      {
+        "path": "/World/HandsOnAppearance/Room/Lights/SoftFill",
+        "position": [
+          -0.7,
+          1.1,
+          2.2
+        ],
+        "target": [
+          -0.1,
+          0.0,
+          0.9
+        ],
+        "intensity": 700.0,
+        "size": [
+          1.1,
+          0.9
+        ],
+        "kelvin": 6500.0
+      },
+      {
+        "path": "/World/HandsOnAppearance/Room/Lights/BenchRim",
+        "position": [
+          1.1,
+          -0.2,
+          2.25
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.89
+        ],
+        "intensity": 550.0,
+        "size": [
+          1.4,
+          0.28
+        ],
+        "kelvin": 5700.0
+      }
+    ],
+    "state_signature": "93175391f6c235502e225ddb793ce2e5db6f8f2ed4c84fa978cf57836093c80b",
+    "inherited_lights_disabled": [
+      "/World/HandsOnDomeLight",
+      "/World/HandsOnKeyLight",
+      "/World/HandsOnFillLight",
+      "/World/HandsOnGlossCatchLight"
+    ],
+    "assets_manifest_sha256": "40e0b21effb1a037aa5b1f52af3c5e865b6fb77f566dad16c1fa2870abaf4ae8",
+    "room_enclosure": {
+      "source": "HandsOn-Bedside/scene/bedside-face-to-face.usda",
+      "visual_only": true
+    },
+    "visual_only": true,
+    "original_robot_and_task_object_materials_preserved": true
+  },
+  "station": {
+    "profile": "handson-station",
+    "applied": true,
+    "asset_sha256": "8f04520055fa0a813bed4791bcd1ae28fccbf3b1cf6b06bee80a27c24599adbd",
+    "asset_manifest_sha256": "72b1fe70d96bf40b38ae91f539d5afcd30ae5302afe244b036e4a18136bdc094",
+    "root": "/World/HandsOnAppearance/Station",
+    "legacy_visuals_hidden": [
+      "/World/HandsOnRobots/CenterRig/rokae_center/rokae_center/visuals",
+      "/World/Task/rokae_center_components/rokae_center_components/visuals",
+      "/World/Task/rokae_center_components/head_main_fov_helper_frame/visuals",
+      "/World/HandsOnRobots/CenterRig/rokae_center/rokae_center_head/visuals",
+      "/World/Task/rokae_center_components/rokae_center_head_fixed_frame/visuals"
+    ],
+    "meshes": 83,
+    "parts": 20,
+    "instances": 83,
+    "bounds_m": [
+      [
+        -1.0900000000000083,
+        -0.3399999999999888,
+        0.3000000004470349
+      ],
+      [
+        -0.4100000000000047,
+        0.340000000000012,
+        1.594657953977585
+      ]
+    ],
+    "appearance_only": true,
+    "camera_state_before": {
+      "/World/RecordCameras/head_camera": {
+        "attributes": {
+          "cameraProjectionType": "pinhole",
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.0008, 10)",
+          "exposure": "0.0",
+          "focalLength": "23.150094985961914",
+          "focusDistance": "1.2000000476837158",
+          "fStop": "0.0",
+          "horizontalAperture": "42.70000076293945",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:cameraLock": "True",
+          "omni:lensdistortion:model": "opencvPinhole",
+          "omni:lensdistortion:opencvPinhole:cx": "431.76727294921875",
+          "omni:lensdistortion:opencvPinhole:cy": "239.91897583007812",
+          "omni:lensdistortion:opencvPinhole:fx": "463.39337158203125",
+          "omni:lensdistortion:opencvPinhole:fy": "463.00189208984375",
+          "omni:lensdistortion:opencvPinhole:imageSize": "(854, 480)",
+          "omni:lensdistortion:opencvPinhole:k1": "0.006466560531407595",
+          "omni:lensdistortion:opencvPinhole:k2": "-0.047953009605407715",
+          "omni:lensdistortion:opencvPinhole:k3": "0.0332237109541893",
+          "omni:lensdistortion:opencvPinhole:k4": "0.0",
+          "omni:lensdistortion:opencvPinhole:k5": "0.0",
+          "omni:lensdistortion:opencvPinhole:k6": "0.0",
+          "omni:lensdistortion:opencvPinhole:p1": "-0.0003528040542732924",
+          "omni:lensdistortion:opencvPinhole:p2": "-0.00010482968355063349",
+          "omni:lensdistortion:opencvPinhole:s1": "0.0",
+          "omni:lensdistortion:opencvPinhole:s2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s3": "0.0",
+          "omni:lensdistortion:opencvPinhole:s4": "0.0",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "24.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:orient": "(0.661586344242096, 0.2349328249692917, -0.2387186586856842, -0.6709124445915222)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(-0.6548241972923279, 0.012561357580125332, 1.5471264123916626)",
+          "xformOpOrder": "[xformOp:translate, xformOp:orient, xformOp:scale]"
+        },
+        "world_matrix": "( (-0.014220159509673369, -0.9998986916437769, 0.0006273058127815312, 0), (0.7755673079605003, -0.01063382818421088, 0.6311753104495224, 0), (-0.6311046964541001, 0.009461931473646767, 0.7756399512443685, 0), (-0.6548241972923279, 0.012561357580125332, 1.5471264123916626, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/World/RecordCameras/wrist_left_camera": {
+        "attributes": {
+          "cameraProjectionType": "pinhole",
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.008, 5)",
+          "exposure": "0.0",
+          "focalLength": "13.60676097869873",
+          "focusDistance": "0.550000011920929",
+          "fStop": "0.0",
+          "horizontalAperture": "42.400001525878906",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:cameraLock": "True",
+          "omni:lensdistortion:model": "opencvPinhole",
+          "omni:lensdistortion:opencvPinhole:cx": "424.0",
+          "omni:lensdistortion:opencvPinhole:cy": "240.0",
+          "omni:lensdistortion:opencvPinhole:fx": "272.1352233886719",
+          "omni:lensdistortion:opencvPinhole:fy": "272.1352233886719",
+          "omni:lensdistortion:opencvPinhole:imageSize": "(848, 480)",
+          "omni:lensdistortion:opencvPinhole:k1": "0.0",
+          "omni:lensdistortion:opencvPinhole:k2": "0.0",
+          "omni:lensdistortion:opencvPinhole:k3": "0.0",
+          "omni:lensdistortion:opencvPinhole:k4": "0.0",
+          "omni:lensdistortion:opencvPinhole:k5": "0.0",
+          "omni:lensdistortion:opencvPinhole:k6": "0.0",
+          "omni:lensdistortion:opencvPinhole:p1": "0.0",
+          "omni:lensdistortion:opencvPinhole:p2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s1": "0.0",
+          "omni:lensdistortion:opencvPinhole:s2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s3": "0.0",
+          "omni:lensdistortion:opencvPinhole:s4": "0.0",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "24.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:orient": "(0, 1, 0, 0)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, 0, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:orient, xformOp:scale]"
+        },
+        "world_matrix": "( (1, 0, 0, 0), (0, -1, 1.2246467991473532e-16, 0), (0, -1.2246467991473532e-16, -1, 0), (0, 0, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/World/RecordCameras/wrist_right_camera": {
+        "attributes": {
+          "cameraProjectionType": "pinhole",
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.008, 5)",
+          "exposure": "0.0",
+          "focalLength": "13.35034465789795",
+          "focusDistance": "0.550000011920929",
+          "fStop": "0.0",
+          "horizontalAperture": "42.400001525878906",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:cameraLock": "True",
+          "omni:lensdistortion:model": "opencvPinhole",
+          "omni:lensdistortion:opencvPinhole:cx": "424.0",
+          "omni:lensdistortion:opencvPinhole:cy": "240.0",
+          "omni:lensdistortion:opencvPinhole:fx": "267.00689697265625",
+          "omni:lensdistortion:opencvPinhole:fy": "267.00689697265625",
+          "omni:lensdistortion:opencvPinhole:imageSize": "(848, 480)",
+          "omni:lensdistortion:opencvPinhole:k1": "0.0",
+          "omni:lensdistortion:opencvPinhole:k2": "0.0",
+          "omni:lensdistortion:opencvPinhole:k3": "0.0",
+          "omni:lensdistortion:opencvPinhole:k4": "0.0",
+          "omni:lensdistortion:opencvPinhole:k5": "0.0",
+          "omni:lensdistortion:opencvPinhole:k6": "0.0",
+          "omni:lensdistortion:opencvPinhole:p1": "0.0",
+          "omni:lensdistortion:opencvPinhole:p2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s1": "0.0",
+          "omni:lensdistortion:opencvPinhole:s2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s3": "0.0",
+          "omni:lensdistortion:opencvPinhole:s4": "0.0",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "24.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:orient": "(0, 1, 0, 0)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, 0, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:orient, xformOp:scale]"
+        },
+        "world_matrix": "( (1, 0, 0, 0), (0, -1, 1.2246467991473532e-16, 0), (0, -1.2246467991473532e-16, -1, 0), (0, 0, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Persp": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.01, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "18.14756202697754",
+          "focusDistance": "400.0",
+          "fStop": "0.0",
+          "horizontalAperture": "20.954999923706055",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -1.3514806694880985)",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "15.290800094604492",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(65.52096, -1.2722219e-14, -90)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(-1.3499999999999999, -0, 1.58)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (2.220446049250313e-16, -1, 2.220446075169146e-16, 0), (0.41436036457756587, 2.940921448233596e-16, 0.9101128986379363, 0), (-0.9101128986379363, -1.1007917449204437e-16, 0.41436036457756587, 0), (-1.3499999999999999, 0, 1.58, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Front": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(1, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "50.0",
+          "focusDistance": "0.0",
+          "fStop": "0.0",
+          "horizontalAperture": "5000.0",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -500)",
+          "projection": "orthographic",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "5000.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(90, -1.2722219e-14, 90)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(500, 0, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (2.220446049250313e-16, 1, 2.220446075169146e-16, 0), (-2.2204460492503136e-16, -2.2204460751691457e-16, 1, 0), (1, -2.2204460492503136e-16, 2.220446049250313e-16, 0), (500, 0, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Top": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(1, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "50.0",
+          "focusDistance": "0.0",
+          "fStop": "0.0",
+          "horizontalAperture": "5000.0",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -500)",
+          "projection": "orthographic",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "5000.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(-1.2722219e-14, -7.016709e-15, -90)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, 0, 500)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (2.220446049250313e-16, -1, 1.2246467691574846e-16, 0), (1, 2.2204460492503128e-16, -2.220446075169146e-16, 0), (2.2204460751691457e-16, 1.224646769157485e-16, 1, 0), (0, 0, 500, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Right": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(1, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "50.0",
+          "focusDistance": "0.0",
+          "fStop": "0.0",
+          "horizontalAperture": "5000.0",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -500)",
+          "projection": "orthographic",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "5000.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(90, -1.41245e-30, 1.2722219e-14)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, -500, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (1, 2.220446075169146e-16, 2.465190357591347e-32, 0), (-7.395571072774041e-32, 2.220446049250313e-16, 1, 0), (2.220446075169146e-16, -1, 2.220446049250313e-16, 0), (0, -500, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      }
+    },
+    "camera_state_after": {
+      "/World/RecordCameras/head_camera": {
+        "attributes": {
+          "cameraProjectionType": "pinhole",
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.0008, 10)",
+          "exposure": "0.0",
+          "focalLength": "23.150094985961914",
+          "focusDistance": "1.2000000476837158",
+          "fStop": "0.0",
+          "horizontalAperture": "42.70000076293945",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:cameraLock": "True",
+          "omni:lensdistortion:model": "opencvPinhole",
+          "omni:lensdistortion:opencvPinhole:cx": "431.76727294921875",
+          "omni:lensdistortion:opencvPinhole:cy": "239.91897583007812",
+          "omni:lensdistortion:opencvPinhole:fx": "463.39337158203125",
+          "omni:lensdistortion:opencvPinhole:fy": "463.00189208984375",
+          "omni:lensdistortion:opencvPinhole:imageSize": "(854, 480)",
+          "omni:lensdistortion:opencvPinhole:k1": "0.006466560531407595",
+          "omni:lensdistortion:opencvPinhole:k2": "-0.047953009605407715",
+          "omni:lensdistortion:opencvPinhole:k3": "0.0332237109541893",
+          "omni:lensdistortion:opencvPinhole:k4": "0.0",
+          "omni:lensdistortion:opencvPinhole:k5": "0.0",
+          "omni:lensdistortion:opencvPinhole:k6": "0.0",
+          "omni:lensdistortion:opencvPinhole:p1": "-0.0003528040542732924",
+          "omni:lensdistortion:opencvPinhole:p2": "-0.00010482968355063349",
+          "omni:lensdistortion:opencvPinhole:s1": "0.0",
+          "omni:lensdistortion:opencvPinhole:s2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s3": "0.0",
+          "omni:lensdistortion:opencvPinhole:s4": "0.0",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "24.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:orient": "(0.661586344242096, 0.2349328249692917, -0.2387186586856842, -0.6709124445915222)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(-0.6548241972923279, 0.012561357580125332, 1.5471264123916626)",
+          "xformOpOrder": "[xformOp:translate, xformOp:orient, xformOp:scale]"
+        },
+        "world_matrix": "( (-0.014220159509673369, -0.9998986916437769, 0.0006273058127815312, 0), (0.7755673079605003, -0.01063382818421088, 0.6311753104495224, 0), (-0.6311046964541001, 0.009461931473646767, 0.7756399512443685, 0), (-0.6548241972923279, 0.012561357580125332, 1.5471264123916626, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/World/RecordCameras/wrist_left_camera": {
+        "attributes": {
+          "cameraProjectionType": "pinhole",
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.008, 5)",
+          "exposure": "0.0",
+          "focalLength": "13.60676097869873",
+          "focusDistance": "0.550000011920929",
+          "fStop": "0.0",
+          "horizontalAperture": "42.400001525878906",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:cameraLock": "True",
+          "omni:lensdistortion:model": "opencvPinhole",
+          "omni:lensdistortion:opencvPinhole:cx": "424.0",
+          "omni:lensdistortion:opencvPinhole:cy": "240.0",
+          "omni:lensdistortion:opencvPinhole:fx": "272.1352233886719",
+          "omni:lensdistortion:opencvPinhole:fy": "272.1352233886719",
+          "omni:lensdistortion:opencvPinhole:imageSize": "(848, 480)",
+          "omni:lensdistortion:opencvPinhole:k1": "0.0",
+          "omni:lensdistortion:opencvPinhole:k2": "0.0",
+          "omni:lensdistortion:opencvPinhole:k3": "0.0",
+          "omni:lensdistortion:opencvPinhole:k4": "0.0",
+          "omni:lensdistortion:opencvPinhole:k5": "0.0",
+          "omni:lensdistortion:opencvPinhole:k6": "0.0",
+          "omni:lensdistortion:opencvPinhole:p1": "0.0",
+          "omni:lensdistortion:opencvPinhole:p2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s1": "0.0",
+          "omni:lensdistortion:opencvPinhole:s2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s3": "0.0",
+          "omni:lensdistortion:opencvPinhole:s4": "0.0",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "24.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:orient": "(0, 1, 0, 0)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, 0, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:orient, xformOp:scale]"
+        },
+        "world_matrix": "( (1, 0, 0, 0), (0, -1, 1.2246467991473532e-16, 0), (0, -1.2246467991473532e-16, -1, 0), (0, 0, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/World/RecordCameras/wrist_right_camera": {
+        "attributes": {
+          "cameraProjectionType": "pinhole",
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.008, 5)",
+          "exposure": "0.0",
+          "focalLength": "13.35034465789795",
+          "focusDistance": "0.550000011920929",
+          "fStop": "0.0",
+          "horizontalAperture": "42.400001525878906",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:cameraLock": "True",
+          "omni:lensdistortion:model": "opencvPinhole",
+          "omni:lensdistortion:opencvPinhole:cx": "424.0",
+          "omni:lensdistortion:opencvPinhole:cy": "240.0",
+          "omni:lensdistortion:opencvPinhole:fx": "267.00689697265625",
+          "omni:lensdistortion:opencvPinhole:fy": "267.00689697265625",
+          "omni:lensdistortion:opencvPinhole:imageSize": "(848, 480)",
+          "omni:lensdistortion:opencvPinhole:k1": "0.0",
+          "omni:lensdistortion:opencvPinhole:k2": "0.0",
+          "omni:lensdistortion:opencvPinhole:k3": "0.0",
+          "omni:lensdistortion:opencvPinhole:k4": "0.0",
+          "omni:lensdistortion:opencvPinhole:k5": "0.0",
+          "omni:lensdistortion:opencvPinhole:k6": "0.0",
+          "omni:lensdistortion:opencvPinhole:p1": "0.0",
+          "omni:lensdistortion:opencvPinhole:p2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s1": "0.0",
+          "omni:lensdistortion:opencvPinhole:s2": "0.0",
+          "omni:lensdistortion:opencvPinhole:s3": "0.0",
+          "omni:lensdistortion:opencvPinhole:s4": "0.0",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "24.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:orient": "(0, 1, 0, 0)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, 0, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:orient, xformOp:scale]"
+        },
+        "world_matrix": "( (1, 0, 0, 0), (0, -1, 1.2246467991473532e-16, 0), (0, -1.2246467991473532e-16, -1, 0), (0, 0, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Persp": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(0.01, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "18.14756202697754",
+          "focusDistance": "400.0",
+          "fStop": "0.0",
+          "horizontalAperture": "20.954999923706055",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -1.3514806694880985)",
+          "projection": "perspective",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "15.290800094604492",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(65.52096, -1.2722219e-14, -90)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(-1.3499999999999999, -0, 1.58)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (2.220446049250313e-16, -1, 2.220446075169146e-16, 0), (0.41436036457756587, 2.940921448233596e-16, 0.9101128986379363, 0), (-0.9101128986379363, -1.1007917449204437e-16, 0.41436036457756587, 0), (-1.3499999999999999, 0, 1.58, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Front": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(1, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "50.0",
+          "focusDistance": "0.0",
+          "fStop": "0.0",
+          "horizontalAperture": "5000.0",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -500)",
+          "projection": "orthographic",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "5000.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(90, -1.2722219e-14, 90)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(500, 0, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (2.220446049250313e-16, 1, 2.220446075169146e-16, 0), (-2.2204460492503136e-16, -2.2204460751691457e-16, 1, 0), (1, -2.2204460492503136e-16, 2.220446049250313e-16, 0), (500, 0, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Top": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(1, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "50.0",
+          "focusDistance": "0.0",
+          "fStop": "0.0",
+          "horizontalAperture": "5000.0",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -500)",
+          "projection": "orthographic",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "5000.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(-1.2722219e-14, -7.016709e-15, -90)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, 0, 500)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (2.220446049250313e-16, -1, 1.2246467691574846e-16, 0), (1, 2.2204460492503128e-16, -2.220446075169146e-16, 0), (2.2204460751691457e-16, 1.224646769157485e-16, 1, 0), (0, 0, 500, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      },
+      "/OmniverseKit_Right": {
+        "attributes": {
+          "clippingPlanes": "[]",
+          "clippingRange": "(1, 10000000)",
+          "exposure": "0.0",
+          "focalLength": "50.0",
+          "focusDistance": "0.0",
+          "fStop": "0.0",
+          "horizontalAperture": "5000.0",
+          "horizontalApertureOffset": "0.0",
+          "omni:kit:centerOfInterest": "(0, 0, -500)",
+          "projection": "orthographic",
+          "purpose": "default",
+          "shutter:close": "0.0",
+          "shutter:open": "0.0",
+          "stereoRole": "mono",
+          "verticalAperture": "5000.0",
+          "verticalApertureOffset": "0.0",
+          "visibility": "inherited",
+          "xformOp:rotateXYZ": "(90, -1.41245e-30, 1.2722219e-14)",
+          "xformOp:scale": "(1, 1, 1)",
+          "xformOp:translate": "(0, -500, 0)",
+          "xformOpOrder": "[xformOp:translate, xformOp:rotateXYZ, xformOp:scale]"
+        },
+        "world_matrix": "( (1, 2.220446075169146e-16, 2.465190357591347e-32, 0), (-7.395571072774041e-32, 2.220446049250313e-16, 1, 0), (2.220446075169146e-16, -1, 2.220446049250313e-16, 0), (0, -500, 0, 1) )",
+        "relationships": {
+          "proxyPrim": []
+        }
+      }
+    },
+    "cameras_exactly_unchanged": true,
+    "physics_authored": false,
+    "legacy_visuals_deactivated": true,
+    "source_assembly_sha256": "c51eab815e6b87fdf0a80dd78215b992aaf2c4ed86723e09bff2cf9cfdc33a2d"
+  },
+  "task_surfaces": {
+    "mode": "source_visuals",
+    "manifest_sha256": "c2d070bb65402330922a6f016645c2a3f2cfa7099fecc5baa0761d619f57ec14",
+    "source_asset_release_sha256": "44acc81709ba986e26555c65bf201e24332e2feacfb90fc9ab27feb69b07487d",
+    "source_visuals_sha256": "c6ecb5ca71bcc0a7698fcedc0551f234a13ec758ef1cb22fa9bd81d6dd803b62",
+    "portable_layer_sha256": "882064d1a6103c988c42d472254e74ce35ad5e36b959d92c33507032325085ba",
+    "applied_bindings": 3,
+    "materials": 2,
+    "absent_in_this_native_scene": [],
+    "bindings": [
+      {
+        "target_prim": "/World/Task/plate/plate/visuals/plate_visual/plate_visual",
+        "material": "/World/V14Materials/M0000"
+      },
+      {
+        "target_prim": "/World/Task/plate/plate/visuals/plate_rim_visual/plate_rim_visual",
+        "material": "/World/V14Materials/M0000"
+      },
+      {
+        "target_prim": "/World/Task/_025_mug/_025_mug/visuals/mug_vis/mug_vis",
+        "material": "/World/V14Materials/M0001"
+      }
+    ]
+  },
+  "cables": {
+    "profile": {
+      "schema": "handson.wrist_cable_routing.v1",
+      "hardware": "rokae_ar5_5_08_wuji1",
+      "visual_bundle_sha256": "4060eafd007910b04b9a389c0e5973f7c2b299cde57ce64bf105fe1344d9bf05",
+      "radius_m": 0.0038,
+      "role": "visual routing approximation; no cable physics",
+      "sides": {
+        "left": {
+          "palm_link": "left_palm_link",
+          "forearm_link": "link5_left",
+          "palm_controls_m": [
+            [
+              0.0014,
+              0.0206,
+              0.015
+            ],
+            [
+              -0.007911654099831023,
+              0.04266265360221742,
+              0.015046297132560886
+            ],
+            [
+              0.003288345900168979,
+              0.057502653602217416,
+              -0.003153702867439122
+            ],
+            [
+              0.014628345900168975,
+              0.0639426536022174,
+              -0.02023370286743912
+            ]
+          ],
+          "forearm_entry_m": [
+            -0.03949314744014087,
+            0.027545661166755414,
+            -0.11482497763313337
+          ],
+          "forearm_outward": [
+            -0.9699153823533205,
+            0.22716941662229287,
+            -0.08751118343331296
+          ],
+          "length_m": 0.278,
+          "anchor_evidence": {
+            "surface_point_m": [
+              -0.04143297820484751,
+              0.028,
+              -0.115
+            ],
+            "surface_normal": [
+              -0.9699153823533205,
+              0.22716941662229287,
+              -0.08751118343331296
+            ],
+            "entry_inset_m": 0.002,
+            "source_mesh": "links/link5_left.usdc",
+            "observability": "estimated hidden forearm endpoint; not an observed connector"
+          },
+          "reorient_strain_relief": true,
+          "proximal_revision": {
+            "reason": "Original photo fit crossed the physical camera bracket",
+            "camera_ray_depth_scale": 1.4,
+            "maximum_prefix_centerline_pixel_shift": 7.106,
+            "status": "estimated clearance correction; not a measured cable route"
+          }
+        },
+        "right": {
+          "palm_link": "right_palm_link",
+          "forearm_link": "link5_right",
+          "palm_controls_m": [
+            [
+              -0.0044,
+              -0.022,
+              0.015
+            ],
+            [
+              -0.0052,
+              -0.0475,
+              0.015
+            ],
+            [
+              -0.0064,
+              -0.0725,
+              0.015
+            ],
+            [
+              -0.0113,
+              -0.109,
+              0.015
+            ]
+          ],
+          "forearm_entry_m": [
+            -0.039493147440140826,
+            -0.027545661166755414,
+            -0.11482497763313337
+          ],
+          "forearm_outward": [
+            -0.9699153823533205,
+            -0.22716941662229287,
+            -0.08751118343331296
+          ],
+          "length_m": 0.301,
+          "anchor_evidence": {
+            "surface_point_m": [
+              -0.04143297820484747,
+              -0.028,
+              -0.115
+            ],
+            "surface_normal": [
+              -0.9699153823533205,
+              -0.22716941662229287,
+              -0.08751118343331296
+            ],
+            "entry_inset_m": 0.002,
+            "source_mesh": "links/link5_right.usdc",
+            "observability": "estimated hidden forearm endpoint; not an observed connector"
+          }
+        }
+      },
+      "sha256": "4cf7350d21b02f04306495f045fa83ec8940135f17827846406eb362804ad3ac"
+    },
+    "mesh_paths": {
+      "left": "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/RoutedWristLead/Cable",
+      "right": "/World/HandsOnRobots/RightRobot/base_right/right_palm_link/visuals/RoutedWristLead/Cable"
+    },
+    "physics_signature": "6f5a7d249aa25e56993c95a0f03b00bfefb795d31178fd9faf5156a79fb29749",
+    "old_visibility": {
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals/left_WristLead/left_WristLead": "inherited",
+      "/World/HandsOnRobots/RightRobot/base_right/right_palm_link/visuals/BlenderVisuals/right_WristLead/right_WristLead": "inherited",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals/left_StrainRelief": "inherited",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals/left_ReliefRib1": "inherited",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals/left_ReliefRib2": "inherited",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals/left_ReliefRib4": "inherited",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals/left_ReliefRib3": "inherited",
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals/left_ReliefRib0": "inherited"
+    },
+    "bundle_paths": [
+      "/World/HandsOnRobots/LeftRobot/base_left/left_palm_link/visuals/BlenderVisuals",
+      "/World/HandsOnRobots/RightRobot/base_right/right_palm_link/visuals/BlenderVisuals"
+    ]
+  },
+  "hidden_helpers": [],
+  "physics_before": [
+    "6f5a7d249aa25e56993c95a0f03b00bfefb795d31178fd9faf5156a79fb29749",
+    "b86c3e515c4faec059c86a34ba709d94e75ff7bfb7187788fc1201f7c6041eb5"
+  ],
+  "physics_after": [
+    "6f5a7d249aa25e56993c95a0f03b00bfefb795d31178fd9faf5156a79fb29749",
+    "b86c3e515c4faec059c86a34ba709d94e75ff7bfb7187788fc1201f7c6041eb5"
+  ],
+  "applied_before_physics": true,
+  "restored_native_visuals": 57,
+  "assets_manifest_sha256": "30bf4ef2f1403daac0bc97a52ad7cab5918adcd6f166560e8a4db9b7b84c0f35",
+  "last_refresh_physics_unchanged": true,
+  "camera_verification": {
+    "native_size_verified": true,
+    "intrinsics_max_error_px": 1.5195196908734943e-05,
+    "native_lens_schema": {
+      "fx": 463.39337158203125,
+      "fy": 463.00189208984375,
+      "cx": 431.76727294921875,
+      "cy": 239.91897583007812,
+      "k1": 0.006466560531407595,
+      "k2": -0.047953009605407715,
+      "p1": -0.0003528040542732924,
+      "p2": -0.00010482968355063349,
+      "k3": 0.0332237109541893,
+      "k4": 0.0,
+      "k5": 0.0,
+      "k6": 0.0
+    }
+  }
+}

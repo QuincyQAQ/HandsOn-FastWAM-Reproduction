@@ -1,0 +1,11 @@
+{
+  "steps": 405,
+  "seconds": 13.5,
+  "mode": "demo_3xp75",
+  "p75_frames": 135,
+  "native_time_limit": 120.0,
+  "evaluated_time_limit": 13.5,
+  "control_dt": 0.03333333333333333,
+  "physics_dt": 0.008333333333333333,
+  "n_substeps": 4
+}

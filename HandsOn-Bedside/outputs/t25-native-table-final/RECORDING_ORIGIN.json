@@ -1,0 +1,516 @@
+{
+  "succeed": false,
+  "isaac_warnings": [],
+  "physical_recording_origin": {
+    "strategy": "continuous_current_target_all_velocity_settle",
+    "stability_metric": "velocity_or_static_pose",
+    "physics_steps": 180,
+    "physics_dt": 0.008333333333333333,
+    "initial_settle_seconds": 1.0,
+    "initial_settle_steps": 120,
+    "velocity_zeroing_passes": 3,
+    "post_settle_velocity_zeroing": true,
+    "post_settle_state_write": {
+      "robot_joints": 54,
+      "rigid_bodies": 3,
+      "articulation_roots": 0,
+      "articulation_dofs": 0,
+      "deformable_nodes": 0
+    },
+    "post_settle_sleeping": false,
+    "post_settle_sleep": null,
+    "boundary_state_write_mode": "velocity_only",
+    "contact_warm_start_preserved": true,
+    "gate_max_task_linear_velocity": 0.0004928804360518526,
+    "gate_max_task_angular_velocity": 0.01166356913204881,
+    "gate_max_robot_linear_velocity": 0.0,
+    "gate_max_robot_angular_velocity": 0.0,
+    "gate_max_robot_joint_velocity": 0.0,
+    "gate_task_velocity_stable": false,
+    "gate_task_static_pose_stable": true,
+    "gate_robot_velocity_stable": true,
+    "gate_static_pose_fallback_samples": 60,
+    "gate_pose_samples": 60,
+    "gate_max_task_translation_delta": 1.2013700229374393e-07,
+    "gate_max_task_rotation_delta": 9.494741154953326e-07,
+    "gate_max_fallback_translation_delta": 1.2013700229374393e-07,
+    "gate_max_fallback_rotation_delta": 9.494741154953326e-07,
+    "gate_robot_joint_velocity_peaks": [
+      {
+        "side": "right",
+        "joint": "joint1_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint2_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint3_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint4_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint5_right",
+        "velocity": 0.0
+      }
+    ],
+    "reset_pose_drift_checked": true,
+    "reset_translation_drift_limit": 0.005,
+    "reset_rotation_drift_limit": 0.05235987755982989,
+    "reset_max_translation_drift_m": 0.0006299615126606844,
+    "reset_max_rotation_drift_rad": 1.4440970480242535e-05,
+    "reset_coordinate_drift_limit": 0.005,
+    "reset_max_coordinate_drift": 0.0,
+    "reset_state_coverage": {
+      "rigid_body": 3,
+      "articulation_root": 0,
+      "robot_root": 2,
+      "tcp": 2,
+      "articulation_dof": 0,
+      "robot_joint": 54,
+      "hand_command": 40,
+      "deformable_node": 0
+    },
+    "active_physics_layout": {
+      "format": "handson.active_physics_layout",
+      "version": 1,
+      "rigid_body": {
+        "names": [
+          "/World/Task/_025_mug/_025_mug",
+          "/World/Task/plate/plate",
+          "/World/Task/table/table"
+        ],
+        "valid": [
+          1,
+          1,
+          1
+        ]
+      },
+      "articulation_root": {
+        "names": [],
+        "valid": []
+      },
+      "articulation_dof": {
+        "names": [],
+        "valid": []
+      },
+      "deformable_node": {
+        "names": [],
+        "valid": []
+      }
+    },
+    "expected_active_physics_layout": {
+      "format": "handson.active_physics_layout",
+      "version": 1,
+      "rigid_body": {
+        "names": [
+          "/World/Task/_025_mug/_025_mug",
+          "/World/Task/plate/plate",
+          "/World/Task/table/table"
+        ],
+        "valid": [
+          1,
+          1,
+          1
+        ]
+      },
+      "articulation_root": {
+        "names": [],
+        "valid": []
+      },
+      "articulation_dof": {
+        "names": [],
+        "valid": []
+      },
+      "deformable_node": {
+        "names": [],
+        "valid": []
+      }
+    },
+    "authored_active_physics_layout": {
+      "format": "handson.active_physics_layout",
+      "version": 1,
+      "rigid_body": {
+        "names": [
+          "/World/Task/_025_mug/_025_mug",
+          "/World/Task/plate/plate",
+          "/World/Task/table/table"
+        ],
+        "valid": [
+          1,
+          1,
+          1
+        ]
+      },
+      "articulation_root": {
+        "names": [],
+        "valid": []
+      },
+      "articulation_dof": {
+        "names": [],
+        "valid": []
+      },
+      "deformable_node": {
+        "names": [],
+        "valid": []
+      }
+    },
+    "gate_active_physics_layout": {
+      "format": "handson.active_physics_layout",
+      "version": 1,
+      "rigid_body": {
+        "names": [
+          "/World/Task/_025_mug/_025_mug",
+          "/World/Task/plate/plate",
+          "/World/Task/table/table"
+        ],
+        "valid": [
+          1,
+          1,
+          1
+        ]
+      },
+      "articulation_root": {
+        "names": [],
+        "valid": []
+      },
+      "articulation_dof": {
+        "names": [],
+        "valid": []
+      },
+      "deformable_node": {
+        "names": [],
+        "valid": []
+      }
+    },
+    "final_active_physics_layout": {
+      "format": "handson.active_physics_layout",
+      "version": 1,
+      "rigid_body": {
+        "names": [
+          "/World/Task/_025_mug/_025_mug",
+          "/World/Task/plate/plate",
+          "/World/Task/table/table"
+        ],
+        "valid": [
+          1,
+          1,
+          1
+        ]
+      },
+      "articulation_root": {
+        "names": [],
+        "valid": []
+      },
+      "articulation_dof": {
+        "names": [],
+        "valid": []
+      },
+      "deformable_node": {
+        "names": [],
+        "valid": []
+      }
+    },
+    "active_physics_layout_gate_final_exact_match": true,
+    "reset_drift_sample_count": 181,
+    "reset_drift_expected_sample_count": 181,
+    "reset_drift_all_physics_frames_sampled": true,
+    "authored_reset_snapshot_source": "environment_after_authored_writes_before_first_physics_step",
+    "authored_reset_snapshot_serial": 1,
+    "reset_pose_drift_peaks": [
+      {
+        "kind": "rigid_body",
+        "index": 0,
+        "name": "/World/Task/_025_mug/_025_mug",
+        "translation_m": 0.0006299615126606844,
+        "rotation_rad": 3.5179366253678783e-06,
+        "sample_index": 20
+      },
+      {
+        "kind": "rigid_body",
+        "index": 0,
+        "name": "/World/Task/_025_mug/_025_mug",
+        "translation_m": 0.0006299615126606844,
+        "rotation_rad": 3.4887816015872365e-06,
+        "sample_index": 38
+      },
+      {
+        "kind": "rigid_body",
+        "index": 0,
+        "name": "/World/Task/_025_mug/_025_mug",
+        "translation_m": 0.0006299615126606844,
+        "rotation_rad": 3.53430916795147e-06,
+        "sample_index": 65
+      },
+      {
+        "kind": "rigid_body",
+        "index": 0,
+        "name": "/World/Task/_025_mug/_025_mug",
+        "translation_m": 0.0006299615121319744,
+        "rotation_rad": 3.3337331275478905e-06,
+        "sample_index": 27
+      },
+      {
+        "kind": "rigid_body",
+        "index": 0,
+        "name": "/World/Task/_025_mug/_025_mug",
+        "translation_m": 0.0006299615121319744,
+        "rotation_rad": 3.4702753770726928e-06,
+        "sample_index": 43
+      }
+    ],
+    "require_valid_contact_report": true,
+    "contact_penetration_limit": 0.0005,
+    "initialization_contact_summary": {
+      "valid": true,
+      "sample_count": 181,
+      "invalid_sample_count": 0,
+      "capture_sources": [
+        2
+      ],
+      "maximum_contact_point_count": 4,
+      "maximum_penetration_depth_m": 1.2619420886039734e-06,
+      "deepest_sample_index": 1,
+      "deepest_contact_point_index": 2,
+      "error": null,
+      "expected_sample_count": 181,
+      "all_physics_frames_sampled": true
+    },
+    "gate_contact_summary": {
+      "valid": true,
+      "capture_source": 2,
+      "contact_header_count": 2,
+      "contact_point_count": 4,
+      "friction_anchor_count": 4,
+      "maximum_penetration_depth_m": 1.2042000889778137e-06,
+      "deepest_contact_point_index": 2,
+      "canonical_contact_signature": {
+        "pair_count": 2,
+        "pair_path_indices": [
+          [
+            74,
+            74,
+            79,
+            79
+          ],
+          [
+            75,
+            75,
+            79,
+            79
+          ]
+        ],
+        "pair_counts": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "pair_metrics": [
+          [
+            0.0,
+            0.007327835774069303,
+            1.1733547613481058e-05
+          ],
+          [
+            1.2042000889778137e-06,
+            0.0674620904028656,
+            0.002676548013488324
+          ]
+        ]
+      },
+      "error": null
+    },
+    "initial_geometry_gate_passed": true,
+    "scene_rebuilt_before_reset": false,
+    "scene_generation": 0,
+    "final_reset_pose_drift_checked": true,
+    "final_reset_translation_drift_limit": 0.005,
+    "final_reset_rotation_drift_limit": 0.05235987755982989,
+    "final_reset_coordinate_drift_limit": 0.005,
+    "final_reset_max_translation_drift_m": 0.000629842302846493,
+    "final_reset_max_rotation_drift_rad": 6.385699603558493e-06,
+    "final_reset_max_coordinate_drift": 0.0,
+    "final_reset_state_coverage": {
+      "rigid_body": 3,
+      "articulation_root": 0,
+      "robot_root": 2,
+      "tcp": 2,
+      "articulation_dof": 0,
+      "robot_joint": 54,
+      "hand_command": 40,
+      "deformable_node": 0
+    },
+    "gate_final_translation_delta_limit": 1e-06,
+    "gate_final_rotation_delta_limit": 1e-05,
+    "gate_final_coordinate_delta_limit": 1e-06,
+    "gate_final_max_coordinate_delta": 0.0,
+    "gate_final_state_coverage": {
+      "rigid_body": 3,
+      "articulation_root": 0,
+      "robot_root": 2,
+      "tcp": 2,
+      "articulation_dof": 0,
+      "robot_joint": 54,
+      "hand_command": 40,
+      "deformable_node": 0
+    },
+    "gate_final_coordinate_exact_match": true,
+    "gate_final_max_task_translation_delta_m": 0.0,
+    "gate_final_max_task_rotation_delta_rad": 2.9802322387695312e-08,
+    "final_contact_penetration_limit": 0.0005,
+    "final_contact_summary": {
+      "valid": true,
+      "capture_source": 2,
+      "contact_header_count": 2,
+      "contact_point_count": 4,
+      "friction_anchor_count": 4,
+      "maximum_penetration_depth_m": 1.2042000889778137e-06,
+      "deepest_contact_point_index": 2,
+      "canonical_contact_signature": {
+        "pair_count": 2,
+        "pair_path_indices": [
+          [
+            74,
+            74,
+            79,
+            79
+          ],
+          [
+            75,
+            75,
+            79,
+            79
+          ]
+        ],
+        "pair_counts": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "pair_metrics": [
+          [
+            0.0,
+            0.007327835774069303,
+            1.1733547613481058e-05
+          ],
+          [
+            1.2042000889778137e-06,
+            0.0674620904028656,
+            0.002676548013488324
+          ]
+        ]
+      },
+      "error": null
+    },
+    "final_boundary_physics_gate_passed": true,
+    "final_boundary_state_write": {
+      "robot_joints": 54,
+      "rigid_bodies": 3,
+      "articulation_roots": 0,
+      "articulation_dofs": 0,
+      "deformable_nodes": 0
+    },
+    "final_boundary_restore_sync": true,
+    "robot_hold_target_source": "default_joint_state",
+    "post_settle_robot_hold_target_source": "settled_after_default_joint_state",
+    "default_joint_state_restores": 1,
+    "final_default_joint_state_restore": false,
+    "final_robot_hold_target_source": "accepted_settled_joint_state",
+    "final_hold_target_sync": {
+      "robot_joints": 54,
+      "hand_commands": 40
+    },
+    "final_robot_position_target_error": 0.0,
+    "final_boundary_sleep": null,
+    "final_boundary_physics_steps_after_write": 0,
+    "final_boundary_task_and_joint_velocity_exact_zero": true,
+    "stabilization_velocity_clamp": false,
+    "stabilization_velocity_clamp_scope": "none",
+    "stabilization_velocity_clamp_steps": 0,
+    "stabilization_velocity_clamp_write": null,
+    "linear_velocity_limit": 0.001,
+    "angular_velocity_limit": 0.002,
+    "joint_velocity_limit": 0.001,
+    "joint_velocity_limit_source": "argument",
+    "task_name": "t25_place_cup_on_plate",
+    "stable_seconds_required": 0.5,
+    "stable_steps_required": 60,
+    "stable_steps_observed": 60,
+    "stability_sample_seconds": 0.0,
+    "stability_sample_steps": 1,
+    "stability_sample_interval_seconds": 0.008333333333333333,
+    "full_frame_pose_gate": true,
+    "stability_samples": 60,
+    "timeout_seconds": 39.0,
+    "pose_translation_limit": 1e-06,
+    "pose_rotation_limit": 1e-05,
+    "final_max_task_translation_delta": 7.450580596923828e-09,
+    "final_max_task_rotation_delta": 4.92415179069589e-07,
+    "final_max_linear_velocity": 0.0,
+    "final_max_angular_velocity": 0.0,
+    "final_max_robot_joint_velocity": 0.0,
+    "final_max_task_linear_velocity": 0.0,
+    "final_max_task_angular_velocity": 0.0,
+    "final_robot_joint_velocity_peaks": [
+      {
+        "side": "right",
+        "joint": "joint1_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint2_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint3_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint4_right",
+        "velocity": 0.0
+      },
+      {
+        "side": "right",
+        "joint": "joint5_right",
+        "velocity": 0.0
+      }
+    ],
+    "first_state_write": {
+      "robot_joints": 54,
+      "rigid_bodies": 3,
+      "articulation_roots": 0,
+      "articulation_dofs": 0,
+      "deformable_nodes": 0
+    },
+    "hold_target_sync": {
+      "robot_joints": 54,
+      "hand_commands": 40,
+      "passes": 182
+    },
+    "state_writes": true,
+    "initialization_per_physics_step_velocity_writes": false,
+    "trajectory_per_frame_state_writes": false,
+    "per_frame_state_writes": false
+  }
+}

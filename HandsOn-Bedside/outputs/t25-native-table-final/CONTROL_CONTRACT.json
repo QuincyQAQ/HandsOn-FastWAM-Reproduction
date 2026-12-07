@@ -1,0 +1,87 @@
+{
+  "modes": {
+    "live_direct_hand_control": {
+      "recorded": null,
+      "attribute": "_direct_hand_control",
+      "actual": null,
+      "compared": false
+    },
+    "isaac_arm_render_deferred": {
+      "recorded": true,
+      "attribute": "_deferred_arm_render",
+      "actual": true,
+      "compared": true
+    },
+    "arm_ik_deferred": {
+      "recorded": null,
+      "attribute": "_simplified_post_ik",
+      "actual": null,
+      "compared": false
+    }
+  },
+  "robot_joint_names": {
+    "right": [
+      "joint1_right",
+      "joint2_right",
+      "joint3_right",
+      "joint4_right",
+      "joint5_right",
+      "joint6_right",
+      "joint7_right",
+      "right_finger1_joint1",
+      "right_finger2_joint1",
+      "right_finger3_joint1",
+      "right_finger4_joint1",
+      "right_finger5_joint1",
+      "right_finger1_joint2",
+      "right_finger2_joint2",
+      "right_finger3_joint2",
+      "right_finger4_joint2",
+      "right_finger5_joint2",
+      "right_finger1_joint3",
+      "right_finger2_joint3",
+      "right_finger3_joint3",
+      "right_finger4_joint3",
+      "right_finger5_joint3",
+      "right_finger1_joint4",
+      "right_finger2_joint4",
+      "right_finger3_joint4",
+      "right_finger4_joint4",
+      "right_finger5_joint4"
+    ],
+    "left": [
+      "joint1_left",
+      "joint2_left",
+      "joint3_left",
+      "joint4_left",
+      "joint5_left",
+      "joint6_left",
+      "joint7_left",
+      "left_finger1_joint1",
+      "left_finger2_joint1",
+      "left_finger3_joint1",
+      "left_finger4_joint1",
+      "left_finger5_joint1",
+      "left_finger1_joint2",
+      "left_finger2_joint2",
+      "left_finger3_joint2",
+      "left_finger4_joint2",
+      "left_finger5_joint2",
+      "left_finger1_joint3",
+      "left_finger2_joint3",
+      "left_finger3_joint3",
+      "left_finger4_joint3",
+      "left_finger5_joint3",
+      "left_finger1_joint4",
+      "left_finger2_joint4",
+      "left_finger3_joint4",
+      "left_finger4_joint4",
+      "left_finger5_joint4"
+    ]
+  },
+  "missing_recording": [
+    "live_direct_hand_control",
+    "arm_ik_deferred"
+  ],
+  "scope": "declared mode fields and ordered joints; not complete control equivalence"
+}

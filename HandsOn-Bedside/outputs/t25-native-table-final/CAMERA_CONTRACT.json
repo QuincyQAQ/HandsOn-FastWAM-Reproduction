@@ -1,0 +1,8 @@
+{
+  "task": "t25_place_cup_on_plate",
+  "paper_variant": null,
+  "physics_backend": "physx",
+  "profile_sha256": "b39d906b398b9f5581cf7dbc9006aa2ddf0395b192f8ae806d693cba4af3a5bf",
+  "manifest_sha256": "fdf1da4cb13df402ef7b7256d9447d13ebf6dfb33f20c6ebfcf0f088c8aa76bc",
+  "paper_trial_manifest_sha256": "d2634f3f9fb2844d9c47d5105c6af14f73d58821dd858dfc2f2a9aa285a42c4d"
+}

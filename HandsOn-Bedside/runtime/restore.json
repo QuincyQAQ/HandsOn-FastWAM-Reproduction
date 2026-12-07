@@ -1,0 +1,117 @@
+{
+  "upstream": "e357cb500709857bb92d86e22c4577af2118eb22",
+  "upstream_tree_url": "https://api.github.com/repos/TsinghuaC3I/HandsOn/git/trees/e357cb500709857bb92d86e22c4577af2118eb22?recursive=1",
+  "files_in_upstream": 9293,
+  "matching_upstream": 9283,
+  "overlay_commit": "1d42d4024f061b8488c2d86ff8f23d933c5be19b",
+  "modified_files": [
+    {
+      "path": "handson/handson/evaluation/cameras.py",
+      "upstream": "74b02ec73ff5d95451b7c6230a7919d8f96b0c92",
+      "overlay": "59a6ed06b42b2faf2792759b758b25770019f176"
+    },
+    {
+      "path": "handson/handson/evaluation/cli.py",
+      "upstream": "f2feee889555081e04115f0d3f63e714512e2d3f",
+      "overlay": "f7c7c5aadbbf6520272b36148262a8469dadad2e"
+    },
+    {
+      "path": "handson/handson/evaluation/native.py",
+      "upstream": "356b40ee374b7df1ae25dd88d08d5863fcb8e51e",
+      "overlay": "58be0277a27e6a14e2152a14b8d7d5ffd1833e93"
+    },
+    {
+      "path": "handson/handson/evaluation/paper_trials.py",
+      "upstream": "51230db956164e39b672f3b2de15547a4602c26a",
+      "overlay": "38015e1623c5e03807c7c4f4cd450a1d5a031c13"
+    },
+    {
+      "path": "handson/handson/evaluation/policy.py",
+      "upstream": "ca4d03a6bf91914be17da92f6ee86ebe139b1467",
+      "overlay": "cea620b4198ba0d85938622af0f684b719e80f85"
+    },
+    {
+      "path": "handson/handson/evaluation/rollout.py",
+      "upstream": "e5251f36bb89ad38bbe83b155d2b1b6f42a2be14",
+      "overlay": "52b3de472fafbd2fb69df89dd86a88234e1c6d40"
+    },
+    {
+      "path": "handson/handson/policies/adapters/fastwam.py",
+      "upstream": "3eccf006f7e8acbbfd1d98ec1a4ab78a5eb1ad74",
+      "overlay": "39aa51092a6b504aeeee483c05e0d89bc36a6222"
+    },
+    {
+      "path": "handson/handson/policies/encode_text.py",
+      "upstream": "3509acf7f8b3b66e6b14891904c513327861d571",
+      "overlay": "01c9db5df1b604564f40005145eb3aaca579e071"
+    },
+    {
+      "path": "handson/handson/sim/isaaclab/default_appearance.py",
+      "upstream": "026fa54fe57e9f454920bad6c453f4ea7391d0ce",
+      "overlay": "fb86a44d4596ff029860990ac491b63d3140d379"
+    },
+    {
+      "path": "handson/handson/sim/isaaclab/room_appearance.py",
+      "upstream": "40fb004775925e5d860f76b33b36cf5548a8e519",
+      "overlay": "e11fcaff2e95824779b3211bb0d913ba7170bc05"
+    }
+  ],
+  "additional_runtime_files": [
+    {
+      "path": "scripts/local/run_fastwam_task.py",
+      "overlay": "52788310a5243ef382d41e6577f7c284a44f1980"
+    },
+    {
+      "path": "run_fastwam_task.sh",
+      "overlay": "038c4678fe38300b4ba86db3bcc6f673329b7399"
+    },
+    {
+      "path": "run_handson_sim.sh",
+      "overlay": "4ca6cd886e0b3385e91a7d4dcdc19bbab570aeee",
+      "bedside_launcher": "b1b874a0ecbe610045a83137d825969993672529"
+    },
+    {
+      "path": "local_runtime/fastwam-cup/policy-metadata.json",
+      "overlay": "bdb221243915ba0cd69814b61c5c31a015616bcb"
+    },
+    {
+      "path": "third_party/IsaacLab-HandsOn/apps/handson.fastwam.live.kit",
+      "overlay": "7f8cf3a435e86c3f11473abc4e02d78ca965bef4"
+    }
+  ],
+  "isaaclab_upstream": "37ddf626871758333d6ed89cf64ad702aef127d0",
+  "isaaclab_sparse_files_checked": 1158,
+  "verified_final_runtime_blobs": 9293,
+  "simulation_python": ".venvs/handson-sim/bin/python",
+  "distribution_versions": {
+    "isaacsim": "5.1.0.0",
+    "isaaclab": "0.54.2",
+    "torch": "2.7.0+cu128"
+  },
+  "imported_from_new_root": {
+    "handson": "handson/handson/__init__.py",
+    "isaaclab": "third_party/IsaacLab-HandsOn/source/isaaclab/isaaclab/__init__.py",
+    "fastwam": "handson/handson/policies/adapters/fastwam.py"
+  },
+  "benchmark_assets_verified": true,
+  "cpu_task_factory": {
+    "task": "t25_place_cup_on_plate",
+    "environment": "HandsOnABCIsaacLabEnv",
+    "environment_module": "handson.sim.isaaclab.core_box_env",
+    "paper_variant": null,
+    "hand_type": "wuji1",
+    "physics_backend": "physx",
+    "control_dt": 0.03333333333333333,
+    "physics_dt": 0.008333333333333333,
+    "n_substeps": 4,
+    "native_time_limit": 120.0,
+    "action_contract": "right26_left26_world_palm",
+    "state_dim": 52,
+    "cameras": [
+      "main",
+      "wrist_left",
+      "wrist_right"
+    ],
+    "scope": "CPU factory only; no reset, rendering or policy execution"
+  }
+}

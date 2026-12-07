@@ -1,0 +1,20 @@
+{
+  "linear_velocity_limit": 0.001,
+  "angular_velocity_limit": 0.002,
+  "joint_velocity_limit": 0.001,
+  "initial_settle_seconds": 1.0,
+  "pose_translation_limit": 1e-06,
+  "pose_rotation_limit": 1e-05,
+  "reset_translation_drift_limit": 0.005,
+  "reset_rotation_drift_limit": 0.05235987755982989,
+  "contact_penetration_limit": 0.0005,
+  "stable_seconds": 0.5,
+  "stability_sample_seconds": 0.0,
+  "timeout_seconds": 39.0,
+  "stability_metric": "velocity_or_static_pose",
+  "post_settle_velocity_zeroing": true,
+  "post_settle_sleeping": false,
+  "require_valid_contact_report": true,
+  "stabilization_velocity_clamp": false,
+  "stabilization_velocity_clamp_scope": "none"
+}

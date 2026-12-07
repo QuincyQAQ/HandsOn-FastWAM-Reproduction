@@ -1,0 +1,53 @@
+{
+  "executor": "legacy_native_eef",
+  "formal": false,
+  "render_stride": 16,
+  "physics_backend": "physx",
+  "paper_physics_protocol": true,
+  "smoke_control_steps": 161,
+  "record_stride": 16,
+  "recording_purpose": "dense original capture; policy cadence unchanged",
+  "cadence": {
+    "protocol": "native_rgb_sampled_v1",
+    "render_stride": 16,
+    "policy_horizon": 16,
+    "control_hz": 30,
+    "video_fps": 1.875,
+    "video": "sampled live frames plus terminal; actual times in frames.jsonl",
+    "terminal_frame_max_timestamp_rounding_s": 0.5333333333333333,
+    "physics_or_action_changes": false,
+    "renderer_quality_changes": false
+  },
+  "recording_cadence": {
+    "protocol": "native_rgb_sampled_v1",
+    "render_stride": 16,
+    "policy_horizon": 16,
+    "control_hz": 30,
+    "video_fps": 1.875,
+    "video": "sampled live frames plus terminal; actual times in frames.jsonl",
+    "terminal_frame_max_timestamp_rounding_s": 0.5333333333333333,
+    "physics_or_action_changes": false,
+    "renderer_quality_changes": false
+  },
+  "seed": 0,
+  "prompt": "Take the mug and put it upright in the middle of the plate.",
+  "native_time_limit": 120.0,
+  "evaluated_time_limit": 13.5,
+  "evaluation_budget": {
+    "steps": 405,
+    "seconds": 13.5,
+    "mode": "demo_3xp75",
+    "p75_frames": 135,
+    "native_time_limit_s": 120.0
+  },
+  "action_path": "decode_command -> env.step",
+  "control_dt": 0.03333333333333333,
+  "physics_dt": 0.008333333333333333,
+  "no_future_states_or_reference_actions": false,
+  "setting_selection": null,
+  "setting_applied_before_reset": false,
+  "live_policy_inference": false,
+  "agent_scheduler": false,
+  "reference_actions": "archived_fastwam",
+  "samples_per_pixel": 32
+}

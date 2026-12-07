@@ -1,0 +1,321 @@
+{
+  "comparison": "Recorded seed-0 t25 FastWAM tabletop episode vs new native bedside physics replay",
+  "source_directory": "HandsOn-main/outputs/care-batch-20261106_152040_147176/fastwam-t25_place_cup_on_plate-seed0",
+  "replay_directory": "HandsOn-Bedside/outputs/t25-native-table-final",
+  "checks": {
+    "recorded_source_xml_and_replay_xml_identical": true,
+    "visible_and_collision_bounds_within_1e-5_m_of_source": true,
+    "replay_applied_source_table_material": true,
+    "replay_native_physics_matches_source": true,
+    "matched_appearance_and_renderer_settings": true,
+    "matched_all_161_actions_rewards_success_flags_and_termination_flags": true,
+    "matched_endpoints": true,
+    "matched_episode_and_recorded_frame_steps": true,
+    "archived_action_replay": true
+  },
+  "passed": true,
+  "source_scene_xml": "HandsOn-main/handson/handson/sim/envs/xmls/t25_place_cup_on_plate_scene.xml",
+  "source_scene_xml_sha256": "2b2e91aa9897918f8ca0441905b1300748819263055e5e7830ede90f478265bf",
+  "replay_scene_xml": "HandsOn-Bedside/HandsOn/handson/handson/sim/envs/xmls/t25_place_cup_on_plate_scene.xml",
+  "replay_scene_xml_sha256": "2b2e91aa9897918f8ca0441905b1300748819263055e5e7830ede90f478265bf",
+  "derived_source_bounds_m": {
+    "visible": [
+      [
+        -0.5500000059604645,
+        -0.8,
+        0.8574406671524047
+      ],
+      [
+        0.24999999403953554,
+        0.8,
+        0.9174406671524048
+      ]
+    ],
+    "collider": [
+      [
+        -0.5500000059604645,
+        -0.8,
+        0.8574406671524047
+      ],
+      [
+        0.24999999403953554,
+        0.8,
+        0.9174406671524048
+      ]
+    ]
+  },
+  "measured_replay_bounds_m": {
+    "visible": [
+      [
+        -0.550000011920929,
+        -0.800000011920929,
+        0.8574406821280718
+      ],
+      [
+        0.25,
+        0.800000011920929,
+        0.9174406807869673
+      ]
+    ],
+    "collider": [
+      [
+        -0.550000011920929,
+        -0.800000011920929,
+        0.8574406821280718
+      ],
+      [
+        0.25,
+        0.800000011920929,
+        0.9174406807869673
+      ]
+    ]
+  },
+  "world_frame": "native t25 world, meters, Z-up; entries are [min_xyz, max_xyz]",
+  "max_abs_bound_error_m": 1.4975667039784923e-08,
+  "replay_collision_prim": "/World/Task/table/table/collisions/table_collision/table_collision",
+  "reference_asset_settings": {
+    "geometry_sha256": "6f5a7d249aa25e56993c95a0f03b00bfefb795d31178fd9faf5156a79fb29749",
+    "physics_material_sha256": "b86c3e515c4faec059c86a34ba709d94e75ff7bfb7187788fc1201f7c6041eb5",
+    "visible_table_prim": "/World/Task/table/table/visuals/table_visual/table_visual",
+    "table_material": "/World/HandsOnAppearance/Room/Materials/Table",
+    "profile": {
+      "table": "Wood051",
+      "table_tile_m": 0.8289943186855582,
+      "table_rotate_deg": 90.0,
+      "table_offset": [
+        0.7753986756264037,
+        0.3513282775636104
+      ],
+      "table_roughness": 0.4675102411380146,
+      "table_normal_strength": 0.3
+    },
+    "table_texture": {
+      "material": "/World/HandsOnAppearance/Room/Materials/Table",
+      "asset": "Wood051",
+      "tile_m": [
+        0.8289943186855582,
+        0.8289943186855582
+      ],
+      "world_projection": true,
+      "normal_convention": "OpenGL",
+      "normal_strength": 0.3,
+      "rotate": 90.0,
+      "offset": [
+        0.7753986756264037,
+        0.3513282775636104
+      ],
+      "maps": {
+        "Color": {
+          "file": "Wood051/Color.jpg",
+          "sha256": "c6d61f6bfd2537f7dcb8e4c2264f77e3d8fdfbca14dcf5ff7bade7637d2125b5"
+        },
+        "NormalGL": {
+          "file": "Wood051/NormalGL.jpg",
+          "sha256": "3b175af16c417245ff8fa950de0f7dee6fc77804845825d7d5b988b30946e5e8"
+        },
+        "Roughness": {
+          "file": "Wood051/Roughness.jpg",
+          "sha256": "b4855f803bbbad6fbe8a78d514f453ba1c9989b2972775f46f835402de302b44"
+        }
+      }
+    },
+    "samples_per_pixel": 32,
+    "hardware": "rokae_ar5_5_08_wuji1",
+    "robot_bundle_sha256": "4060eafd007910b04b9a389c0e5973f7c2b299cde57ce64bf105fe1344d9bf05",
+    "station_asset_sha256": "8f04520055fa0a813bed4791bcd1ae28fccbf3b1cf6b06bee80a27c24599adbd"
+  },
+  "mismatched_asset_fields": {},
+  "source_outcome": {
+    "task": "t25_place_cup_on_plate",
+    "seed": 0,
+    "steps": 161,
+    "success": true,
+    "frame_steps": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      80,
+      96,
+      112,
+      128,
+      144,
+      160,
+      161
+    ],
+    "reward": 1.0,
+    "terminated": true,
+    "truncated": false
+  },
+  "replay_outcome": {
+    "task": "t25_place_cup_on_plate",
+    "seed": 0,
+    "steps": 161,
+    "success": true,
+    "frame_steps": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      80,
+      96,
+      112,
+      128,
+      144,
+      160,
+      161
+    ],
+    "reward": 1.0,
+    "terminated": true,
+    "truncated": false
+  },
+  "source_checkpoint_sha256": "9d8532d0ad8b62596ba070f7f663c9e58d67a059523b7fe4c21ea7028bedf46f",
+  "source_steps_jsonl_sha256": "b14db79bf2792f65045231c65e102f137a4973cce685ef64d05589e74e2e370b",
+  "replay_steps_jsonl_sha256": "82ca08f24c4cd3e2f0477fd4d67be1b9a2db3519e596e84fd18b6f7db662f34d",
+  "mismatched_steps_1based": [],
+  "state_endpoints": {
+    "initial": {
+      "025_mug": {
+        "reference_world_pose_xyzw": [
+          -0.21851186454296112,
+          -0.07905524224042892,
+          0.9582053422927856,
+          1.2986178035134799e-06,
+          -1.221114757754549e-06,
+          0.810695469379425,
+          0.5854679942131042
+        ],
+        "replay_world_pose_xyzw": [
+          -0.21851186454296112,
+          -0.07905524224042892,
+          0.9582053422927856,
+          1.2986178035134799e-06,
+          -1.221114757754549e-06,
+          0.810695469379425,
+          0.5854679942131042
+        ],
+        "center_error_m": 0.0,
+        "max_abs_quaternion_difference": 0.0
+      },
+      "tray": {
+        "reference_world_pose_xyzw": [
+          -0.16360551118850708,
+          0.21476739645004272,
+          0.9294402003288269,
+          1.6295887235173723e-06,
+          2.7456640054879244e-06,
+          0.6389541029930115,
+          0.7692447304725647
+        ],
+        "replay_world_pose_xyzw": [
+          -0.16360551118850708,
+          0.21476739645004272,
+          0.9294402003288269,
+          1.6295887235173723e-06,
+          2.7456640054879244e-06,
+          0.6389541029930115,
+          0.7692447304725647
+        ],
+        "center_error_m": 0.0,
+        "max_abs_quaternion_difference": 0.0
+      },
+      "table": {
+        "reference_world_pose_xyzw": [
+          -0.15000000596046448,
+          0.0,
+          0.027440667152404785,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "replay_world_pose_xyzw": [
+          -0.15000000596046448,
+          0.0,
+          0.027440667152404785,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_error_m": 0.0,
+        "max_abs_quaternion_difference": 0.0
+      }
+    },
+    "final": {
+      "025_mug": {
+        "reference_world_pose_xyzw": [
+          -0.1741802841424942,
+          0.15664832293987274,
+          0.9822026491165161,
+          6.967779427213827e-06,
+          2.9666396130778594e-06,
+          0.8314080834388733,
+          0.5556622743606567
+        ],
+        "replay_world_pose_xyzw": [
+          -0.1741802841424942,
+          0.15664832293987274,
+          0.9822026491165161,
+          6.967779427213827e-06,
+          2.9666396130778594e-06,
+          0.8314080834388733,
+          0.5556622743606567
+        ],
+        "center_error_m": 0.0,
+        "max_abs_quaternion_difference": 0.0
+      },
+      "tray": {
+        "reference_world_pose_xyzw": [
+          -0.1636054962873459,
+          0.21476738154888153,
+          0.9294400811195374,
+          1.6582549733357155e-06,
+          3.7030242765467847e-06,
+          0.6389541625976562,
+          0.7692447900772095
+        ],
+        "replay_world_pose_xyzw": [
+          -0.1636054962873459,
+          0.21476738154888153,
+          0.9294400811195374,
+          1.6582549733357155e-06,
+          3.7030242765467847e-06,
+          0.6389541625976562,
+          0.7692447900772095
+        ],
+        "center_error_m": 0.0,
+        "max_abs_quaternion_difference": 0.0
+      },
+      "table": {
+        "reference_world_pose_xyzw": [
+          -0.15000000596046448,
+          0.0,
+          0.027440667152404785,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "replay_world_pose_xyzw": [
+          -0.15000000596046448,
+          0.0,
+          0.027440667152404785,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "center_error_m": 0.0,
+        "max_abs_quaternion_difference": 0.0
+      }
+    }
+  },
+  "max_abs_eef52_difference": {
+    "initial": 0.0,
+    "final": 0.0
+  },
+  "evidence_scope": "RGB backgrounds differ. Tested replay of saved actions; no live policy success-rate comparison."
+}

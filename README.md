@@ -1,4 +1,10 @@
-# HandsOn 双机 FastWAM 视频复现
+# HandsOn + FastWAM 面对面病房
+
+本分支保存面对面病房和已完成的放杯回放。病人坐在床沿，机器人停在原版 160 × 80 厘米工作桌对面。seed 0 使用存档 FastWAM 指令，第 161 步放杯成功。场景还原和运行命令见[床旁操作说明](HandsOn-Bedside/README.md)。
+
+[原录像与病房首帧对照](HandsOn-Bedside/outputs/t25-native-table-final/tabletop-comparison.jpg) · [放杯录像](HandsOn-Bedside/outputs/t25-native-table-final/bedside.mp4) · [原生物理与动作核验](HandsOn-Bedside/outputs/t25-native-table-final/TABLE_COMPARISON.json)
+
+## 原始 HandsOn 双机 FastWAM 视频复现
 
 在 HKUST 昇腾服务器上运行 FastWAM，在本机 Isaac Sim 中执行动作、采集主相机和双腕相机，再用 FFmpeg 写出视频。本仓库保存实验用的本地改动、调度脚本、配置，以及可与原始回合核对的 13 条主视角录像。
 

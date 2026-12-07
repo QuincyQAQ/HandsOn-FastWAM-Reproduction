@@ -1,0 +1,33 @@
+{
+  "task": "t25_place_cup_on_plate",
+  "paper_variant": null,
+  "policy_probe": {
+    "action_horizon": 16,
+    "history_frames": 1,
+    "history_stride": 16,
+    "transport": "recorded_fastwam",
+    "task": "t25_place_cup_on_plate",
+    "paper_variant": null,
+    "prompt": "Take the mug and put it upright in the middle of the plate.",
+    "max_chunks": 10000,
+    "ffmpeg": "/usr/bin/ffmpeg"
+  },
+  "benchmark": {
+    "executor": "legacy_native_eef",
+    "formal": false,
+    "render_stride": 16,
+    "physics_backend": "physx",
+    "paper_physics_protocol": true,
+    "smoke_control_steps": 161,
+    "record_stride": 16,
+    "recording_purpose": "dense original capture; policy cadence unchanged"
+  },
+  "source_revision": "packaged",
+  "evaluation_budget": {
+    "steps": 405,
+    "seconds": 13.5,
+    "mode": "demo_3xp75",
+    "p75_frames": 135,
+    "native_time_limit_s": 120.0
+  }
+}

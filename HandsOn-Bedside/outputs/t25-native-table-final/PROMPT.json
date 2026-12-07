@@ -1,0 +1,23 @@
+{
+  "prompt": "Take the mug and put it upright in the middle of the plate.",
+  "canonical_prompt": "Pick up the mug and place it upright in the center of the plate.",
+  "goal_id": "935cc727fa7b90539a99ed2163cdfeb178e3737a29283bb33d8d538c6cef34c7",
+  "prompt_variant": "train_21",
+  "prompt_variant_index": 21,
+  "prompt_split": "train",
+  "language_seed": 20260924,
+  "episode_uid": "handson:t25_place_cup_on_plate:seed:0",
+  "draw_sha256": "7b824d514f9f15d607b73924fedf335550b8936a590354265ec0212000b28fcf",
+  "draw_index": 0,
+  "language_bank_sha256": "5d6d52c55c037c7eaa396e5a490b5d65bf8cda778f6d801ad8b62c46b8b83a2d",
+  "constant_within_episode": true,
+  "heldout_in_production": false,
+  "goal": {
+    "mode": "fixed_instruction_or_observed_visual_target"
+  },
+  "native_goal_readback": {
+    "mode": "fixed_instruction_or_observed_visual_target"
+  },
+  "source": "paper language bank bound to native seeded reset",
+  "native_goals_mutated": false
+}

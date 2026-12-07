@@ -1,0 +1,95 @@
+{
+  "source": "HandsOn-Bedside/scene/bedside-face-to-face.usda",
+  "visual_layer": "bedside_visual.usdc",
+  "prims": [
+    "/World/Hospital",
+    "/World/Patient",
+    "/World/MobileRobot"
+  ],
+  "physics_signature": "6f5a7d249aa25e56993c95a0f03b00bfefb795d31178fd9faf5156a79fb29749",
+  "physics_material_signature": "b86c3e515c4faec059c86a34ba709d94e75ff7bfb7187788fc1201f7c6041eb5",
+  "native_physics_unchanged": true,
+  "patient": "stationary seated patient",
+  "patient_hip_xyz_m": [
+    0.7100000000000001,
+    3.241851231905457e-16,
+    -0.26703515625000007
+  ],
+  "patient_forward": [
+    -1,
+    0,
+    0
+  ],
+  "robot_forward": [
+    1,
+    0,
+    0
+  ],
+  "mobile_base": "parked visual chassis",
+  "native_control": "t25 articulated arms and rigid mug and plate",
+  "navigation": false,
+  "agent_scheduler": false,
+  "patient_visible_to_policy": true,
+  "tray_initial_xyz_m": [
+    -0.16360551118850708,
+    0.21476739645004272,
+    0.9294402003288269
+  ],
+  "mug_initial_xyz_m": [
+    -0.21851186454296112,
+    -0.07905524224042892,
+    0.9582053422927856
+  ],
+  "table_height_m": 0.9174406671524048,
+  "table_source": "native t25",
+  "table_bounds_m": [
+    [
+      -0.550000011920929,
+      -0.800000011920929,
+      0.8574406821280718
+    ],
+    [
+      0.25,
+      0.800000011920929,
+      0.9174406807869673
+    ]
+  ],
+  "table_body_pose_xyzw": [
+    -0.15000000596046448,
+    0.0,
+    0.027440667152404785,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "table_bounds_frame": "live PhysX table body",
+  "table_dimensions_xyz_m": [
+    0.800000011920929,
+    1.600000023841858,
+    0.05999999865889549
+  ],
+  "table_material": "/World/HandsOnAppearance/Room/Materials/Table",
+  "visual_table_path": "/World/Task/table/table/visuals/table_visual/table_visual",
+  "collision_table_path": "/World/Task/table/table/collisions/table_collision/table_collision",
+  "collision_table_bounds_m": [
+    [
+      -0.550000011920929,
+      -0.800000011920929,
+      0.8574406821280718
+    ],
+    [
+      0.25,
+      0.800000011920929,
+      0.9174406807869673
+    ]
+  ],
+  "table_bounds_max_delta_m": 0.0,
+  "observer_camera": "/World/BedsideView",
+  "closeup_camera": "/World/TaskDetailView",
+  "policy_cameras": [
+    "main",
+    "wrist_left",
+    "wrist_right"
+  ]
+}

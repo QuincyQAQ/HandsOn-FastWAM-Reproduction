@@ -1,0 +1,123 @@
+{
+  "method": "OpenCV SIFT in four tabletop-only rectangles, excluding cup, plate and hands. Forward and reverse nearest-neighbor ratio 0.72 applied independently, retaining only reciprocal pairs. No spatial cutoff during matching.",
+  "opencv_version": "4.13.0",
+  "compared_files": {
+    "reference": "HandsOn-main/outputs/care-batch-20261106_152040_147176/fastwam-t25_place_cup_on_plate-seed0/initial_000_main.png",
+    "restored_bedside": "HandsOn-Bedside/outputs/t25-native-table-final/initial_000_main.png",
+    "previous_bedside": "HandsOn-Bedside/outputs/t25-face-to-face/initial_000_main.png"
+  },
+  "calibration_files": {
+    "reference": "HandsOn-main/outputs/care-batch-20261106_152040_147176/fastwam-t25_place_cup_on_plate-seed0/camera_initial_000.json",
+    "restored_bedside": "HandsOn-Bedside/outputs/t25-native-table-final/camera_initial_000.json",
+    "previous_bedside": "HandsOn-Bedside/outputs/t25-face-to-face/camera_initial_000.json"
+  },
+  "initial_main_frame_sha256": {
+    "reference": "eac362733b75e82e8e3a22b5b0b299f7ea918cd980eeedf62b1b19020d4b5625",
+    "restored_bedside": "075ba0a7f5db9cc9bae95381acdb6a59cee9551c677cc1c0bda861f4768dae8d",
+    "previous_bedside": "4092645b6305fad4581d50c4e5faecc8a7e691425b7ea60651e06758e9dd9bd7"
+  },
+  "matches": {
+    "restored_bedside": {
+      "reference_keypoints": 674,
+      "other_keypoints": 516,
+      "reference_regions_xyxy": [
+        [
+          130,
+          127,
+          730,
+          174
+        ],
+        [
+          22,
+          226,
+          188,
+          356
+        ],
+        [
+          20,
+          378,
+          465,
+          467
+        ],
+        [
+          752,
+          252,
+          838,
+          460
+        ]
+      ],
+      "max_diff_actual_opengl": 0.0,
+      "max_diff_intrinsic": 0.0,
+      "mutual_sift_ratio_0.72": 25,
+      "regions_matches": [
+        3,
+        8,
+        10,
+        4
+      ],
+      "median_px": 0.5455818821605495,
+      "p95_px": 3.7425341427153636,
+      "within_1px": 16,
+      "within_2px": 23,
+      "median_delta_xy_px": [
+        -0.056854248046875,
+        0.1768798828125
+      ]
+    },
+    "previous_bedside": {
+      "reference_keypoints": 674,
+      "other_keypoints": 187,
+      "reference_regions_xyxy": [
+        [
+          130,
+          127,
+          730,
+          174
+        ],
+        [
+          22,
+          226,
+          188,
+          356
+        ],
+        [
+          20,
+          378,
+          465,
+          467
+        ],
+        [
+          752,
+          252,
+          838,
+          460
+        ]
+      ],
+      "max_diff_actual_opengl": 0.0,
+      "max_diff_intrinsic": 0.0,
+      "mutual_sift_ratio_0.72": 0
+    }
+  },
+  "far_table_edge": {
+    "method": "Project 1000 points on the original far table edge using the recorded 854x480 camera extrinsics, intrinsics and OpenCV distortion. For columns 125..734 measure the median CIELab color difference across two rows, searching vertical offsets +/-18 pixels for the strongest edge.",
+    "far_edge_xyz_m": "x=0.25; y spans [-0.8,0.8]; top z=0.917440667",
+    "peak_offsets_and_contrast": {
+      "reference": {
+        "offset_pixels": -1,
+        "median_lab_contrast": 21.656407827707714
+      },
+      "restored_bedside": {
+        "offset_pixels": 0,
+        "median_lab_contrast": 52.33065295263305
+      },
+      "previous_bedside": {
+        "offset_pixels": -12,
+        "median_lab_contrast": 1.4142135623730951
+      }
+    },
+    "absolute_peak_offset_difference_pixels": 1,
+    "projected_midpoint_y_at_original_height_px": 108.58510613356052,
+    "projected_midpoint_y_at_unrandomized_0.89m_px": 118.60532561865128
+  },
+  "scope": "Matched initial main camera frames only. Illumination and background differ; this measures visible correspondence, independently of the simulator geometry and physics checks."
+}

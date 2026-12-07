@@ -1,0 +1,53 @@
+{
+  "task": "t25_place_cup_on_plate",
+  "seed": 0,
+  "steps": 161,
+  "success": true,
+  "native_terminated": true,
+  "native_reward": 1.0,
+  "policy": "replay_of_fastwam",
+  "live_inference": false,
+  "checkpoint_sha256": "9d8532d0ad8b62596ba070f7f663c9e58d67a059523b7fe4c21ea7028bedf46f",
+  "native_physics_unchanged": true,
+  "observer": "bedside.mp4",
+  "detail": "task-detail.mp4",
+  "agent_scheduler": false,
+  "navigation": false,
+  "render_samples_per_pixel": 32,
+  "reference_action_count": 161,
+  "all_executed_actions_match": true,
+  "all_native_rewards_and_termination_flags_match": true,
+  "action_file_sha256": "b14db79bf2792f65045231c65e102f137a4973cce685ef64d05589e74e2e370b",
+  "initial": {
+    "mug_xyz_m": [
+      -0.21851186454296112,
+      -0.07905524224042892,
+      0.9582053422927856
+    ],
+    "plate_xyz_m": [
+      -0.16360551118850708,
+      0.21476739645004272,
+      0.9294402003288269
+    ],
+    "horizontal_center_distance_m": 0.2989087664250007,
+    "reference_eef52_max_abs_delta": 0.0,
+    "reference_mug_center_delta_m": 0.0,
+    "reference_plate_center_delta_m": 0.0
+  },
+  "final": {
+    "mug_xyz_m": [
+      -0.1741802841424942,
+      0.15664832293987274,
+      0.9822026491165161
+    ],
+    "plate_xyz_m": [
+      -0.1636054962873459,
+      0.21476738154888153,
+      0.9294400811195374
+    ],
+    "horizontal_center_distance_m": 0.05907326901212418,
+    "reference_eef52_max_abs_delta": 0.0,
+    "reference_mug_center_delta_m": 0.0,
+    "reference_plate_center_delta_m": 0.0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mode": "producer_copy",
+  "original_file_sha256": "e9b53f5ee3e32a1d2022944300877c483365cd67a4c0dee4b057c77f8eaee2a5",
+  "producer_file_sha256": "77bf602bf1f3ac1c55b23f8128bf4ccd7a788e1c196a01c9b4cc4ca82763b156",
+  "offline_evidence": "A03 captured live arrays; contact_numeric_001/RESULT.json",
+  "original_function_sha256": "f5a360fdab52c05ffe465524a2a9328c542d7884f1a28d1d492c2996773b803c",
+  "candidate_function_sha256": "9e2db4f97d6749fe6a0a198218f2afb35f9ef7e9ea46165758d2ee1fb6e7f6b6",
+  "exact_array_equal_preserved": true,
+  "physical_thresholds_changed": false,
+  "task_success_changed": false,
+  "source_files_modified": false,
+  "writes_physics": false
+}

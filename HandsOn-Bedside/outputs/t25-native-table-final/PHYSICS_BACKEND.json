@@ -1,0 +1,17 @@
+{
+  "physics_backend": "physx",
+  "hand_type": "wuji1",
+  "rendering": "handson",
+  "action_contract": "right26_left26_world_palm",
+  "runtime_quaternion_order": "wxyz",
+  "graphics_transform_sync": "native_physx",
+  "versions": {
+    "isaacsim": "5.1.0.0",
+    "isaaclab": "0.54.2",
+    "warp-lang": "1.18.0"
+  },
+  "paper_physics_protocol": true,
+  "control_dt": 0.03333333333333333,
+  "physics_dt": 0.008333333333333333,
+  "n_substeps": 4
+}
