@@ -7,7 +7,7 @@
 从新分支克隆后，进入床旁项目目录运行以下命令。源码与场景资源分别按固定 Git 版本和文件哈希核验。重放使用已保存的模型动作，不需要另起 FastWAM 服务。
 
 ```bash
-git clone --branch g --single-branch https://github.com/QuincyQAQ/HandsOn-FastWAM-Reproduction.git
+git clone --branch v1 --single-branch https://github.com/QuincyQAQ/HandsOn-FastWAM-Reproduction.git
 cd HandsOn-FastWAM-Reproduction/HandsOn-Bedside
 python3 restore_handson.py
 python3 scene/restore_assets.py
